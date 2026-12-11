@@ -129,7 +129,7 @@ export class RegistroModuloComponent implements OnInit {
     const maxSize = 80 * 1024 * 1024;
 
     if (file.size > maxSize) {
-      this.apiService.message('O arquivo deve ter no máximo 10MB.');
+      this.apiService.message('O arquivo deve ter no máximo 80MB.');
       this.selectedFile = null;
       input.value = ''
       return;
